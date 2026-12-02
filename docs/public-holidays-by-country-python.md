@@ -222,7 +222,7 @@ I found no disagreement. The repo's own tests go further: they compare each regi
 
 ## More countries and years
 
-The [World Public Holidays 2000-2050 pack](https://buy.polar.sh/polar_cl_GyNejNT1XIOvB0AyazglLeeinrcYHfdmPngZm1qqqg0?utm_source=github&utm_medium=readme&utm_campaign=H&utm_content=world-public-holidays) ($19, one-time; Polar is the merchant of record and handles sales tax) covers 156 countries and 60 subdivisions (UK nations, Australian states, Canadian provinces, German states, Swiss cantons), 2000-2050, wherever the same check passes, as CSV, JSON, SQLite and .ics with a business-day helper. Region-years where the implementations disagree are listed as not covered.
+The [World Public Holidays 2000-2050 pack](https://buy.polar.sh/polar_cl_GyNejNT1XIOvB0AyazglLeeinrcYHfdmPngZm1qqqg0?utm_source=github&utm_medium=readme&utm_campaign=H&utm_content=world-public-holidays) ($19, one-time; Polar is the merchant of record and handles sales tax) covers 156 countries and 61 subdivisions (UK nations, Australian states, Canadian provinces, German states, Swiss cantons), 2000-2050, wherever the same check passes, as CSV, JSON, SQLite and .ics with a business-day helper. Region-years where the implementations disagree are listed as not covered.
 
 It is also in the [All-Access yearly plan](https://buy.polar.sh/polar_cl_xydfuofU72fdp6xSOHFtihAuniUFagYOwR9zf2M03Gl?utm_source=github&utm_medium=readme&utm_campaign=ALLACCESS&utm_content=world-public-holidays) with every Plainfold data pack. Details: [README](../README.md#more-countries-and-years).
 
